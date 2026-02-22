@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NLP Based AI Frontend Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>NLP Based AI Frontend Generator</h1>
+
+<textarea id="prompt" placeholder="Enter UI prompt here..."></textarea>
+
+<br>
+
+<button onclick="generateUI()">Generate UI</button>
+
+<div class="tabs">
+<button onclick="showTab('html')">HTML</button>
+<button onclick="showTab('css')">CSS</button>
+<button onclick="showTab('js')">JS</button>
+</div>
+
+<textarea id="htmlCode" class="codeBox"></textarea>
+<textarea id="cssCode" class="codeBox"></textarea>
+<textarea id="jsCode" class="codeBox"></textarea>
+
+<iframe id="preview"></iframe>
+
+<br>
+
+<button onclick="downloadCode()">Download Code</button>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
